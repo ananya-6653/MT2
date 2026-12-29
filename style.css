@@ -1,0 +1,8 @@
+body{
+    font-family:Arial, Helvetica, sans-serif; padding:30px;
+}
+.timetable-container{max-width:800px; margin:0 auto; background-color:blue; border:1px solid; box-shadow:0 2px 6px; color:blue; text-decoration: aliceblue;}
+.trow1{background-color: lightskyblue; fontsize:14px; padding:10px 12px;}
+.greyrow{background-color: grey;}
+table{width:100%;}
+td{padding:10px 12px; border: 1px solid; font-size: 14px;}
